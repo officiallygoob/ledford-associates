@@ -53,7 +53,7 @@
           okSend = res.ok && out && out.ok;
         } catch (_) { /* static host has no /api */ }
         if (!okSend) {
-          const res = await fetch("https://formsubmit.co/ajax/info@ledfordllc.com", {
+          const res = await fetch("https://formsubmit.co/ajax/info@level5interiors.net", {
             method: "POST",
             headers: { "Content-Type": "application/json", "Accept": "application/json" },
             body: JSON.stringify(payload),
@@ -66,7 +66,7 @@
         if (ok) ok.style.display = "block";
       } catch (err) {
         if (btn) { btn.disabled = false; btn.textContent = "Send bid request"; }
-        alert("Could not send just now. Email info@ledfordllc.com directly.");
+        alert("Could not send just now. Email info@level5interiors.net directly.");
       }
     });
   }

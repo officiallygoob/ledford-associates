@@ -48,7 +48,7 @@ def list_photos():
 
 
 
-CONTACT_TO = "info@ledfordllc.com"
+CONTACT_TO = "info@level5interiors.net"
 CONTACT_LOG = ROOT / "contact-submissions.jsonl"
 
 

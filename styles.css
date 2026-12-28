@@ -1,9 +1,10 @@
-/* Ledford Construction LLC — 2026 rebuild */
+/* Level 5 Interiors, Inc. — 2026 rebuild */
 :root {
-  --navy: #0a1834;
-  --navy-2: #12264a;
-  --red: #e21824;
-  --red-d: #b8141c;
+  --navy: #071833;
+  --navy-2: #0f274c;
+  --red: #c8102e;
+  --red-d: #a50d26;
+  --blue: #0d6fd4;
   --paper: #f3efe6;
   --paper-2: #e8e2d6;
   --ink: #12151a;
@@ -57,7 +58,7 @@ p { margin: 0 0 .7rem; color: var(--muted); }
   display: grid;
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
-  padding: .45rem 0;
+  padding: .55rem 0;
   gap: 1rem;
 }
 .header-tools {
@@ -66,25 +67,15 @@ p { margin: 0 0 .7rem; color: var(--muted); }
   align-items: center;
   gap: 1rem;
 }
-.logo { justify-self: center; display: flex; align-items: center; gap: .55rem; color: inherit; }
-.logo .mark { height: 40px; width: auto; display: block; background: none; border: 0; }
-.logo-text { display: flex; flex-direction: column; line-height: 1.05; }
-.logo-text strong {
-  font-family: var(--sans);
-  font-style: italic;
-  font-weight: 700;
-  font-size: .95rem;
-  letter-spacing: .06em;
-  text-transform: uppercase;
-  color: #0253d1;
-}
-.logo-text em {
-  font-style: normal;
-  font-size: .58rem;
-  letter-spacing: .18em;
-  text-transform: uppercase;
-  font-weight: 600;
-  color: var(--red);
+.logo { justify-self: center; display: flex; align-items: center; color: inherit; }
+.logo .mark {
+  height: 72px;
+  width: auto;
+  max-width: min(280px, 42vw);
+  display: block;
+  background: none;
+  border: 0;
+  object-fit: contain;
 }
 .nav-left, .nav-right { display: flex; align-items: center; gap: 1.1rem; }
 .nav-right { justify-self: end; }
@@ -173,7 +164,7 @@ p { margin: 0 0 .7rem; color: var(--muted); }
   padding: 5.2rem 0 4.2rem;
   position: relative;
 }
-.hero .eyebrow { color: #e8b0a8; }
+.hero .eyebrow { color: #f0a3ad; }
 .hero h1 { color: var(--white); max-width: 14ch; }
 .hero p { color: rgba(251,250,247,.78); max-width: 36rem; }
 
@@ -317,17 +308,12 @@ input:focus, textarea:focus { border-bottom-color: var(--red); }
   padding: 2rem 0 1.3rem;
   font-size: .92rem;
 }
-.footer-social { margin: .85rem 0 0; display: flex; align-items: center; gap: .65rem; }
-.li-mark { display: inline-flex; line-height: 0; opacity: .95; }
-.li-mark img { width: 28px; height: 28px; display: block; }
-.li-mark:hover { opacity: 1; }
-.site-footer a.li-mark:hover { color: inherit; }
+.site-footer p { color: rgba(251,250,247,.82); }
 .site-footer a { color: rgba(251,250,247,.78); }
 .site-footer a:hover { color: var(--white); }
-.foot-grid { display: grid; grid-template-columns: 1.2fr 1fr 1fr 1fr; gap: 2rem; }
-.site-footer .logo .mark { height: 38px; }
-.site-footer .logo-text strong { color: #6ea6ff; }
-.site-footer .logo-text em { color: #ff6b6b; }
+.foot-grid { display: grid; grid-template-columns: 1.35fr 1fr 1fr 1fr; gap: 2rem; }
+.site-footer .logo { justify-self: start; }
+.site-footer .logo .mark { height: 68px; max-width: 240px; }
 .legal { margin-top: 1.4rem; padding-top: .9rem; border-top: 1px solid rgba(255,255,255,.12); color: rgba(251,250,247,.5); font-size: .78rem; display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 
 .page-hero { padding: 1.6rem 0 .8rem; }
@@ -336,6 +322,8 @@ input:focus, textarea:focus { border-bottom-color: var(--red); }
 /* overflow-x on html/body breaks position:sticky; clip wide bits on sections instead */
 main, .site-footer, .hero, .trust { overflow-x: clip; }
 img, video { max-width: 100%; height: auto; }
+.logo .mark { height: 72px; }
+.site-footer .logo .mark { height: 68px; }
 .gallery img { height: 210px; }
 
 @media (max-width: 1080px) {
@@ -347,7 +335,7 @@ img, video { max-width: 100%; height: auto; }
     width: 100%;
   }
   body {
-    padding-top: calc(3.4rem + env(safe-area-inset-top, 0px));
+    padding-top: calc(4.35rem + env(safe-area-inset-top, 0px));
   }
   .wrap { width: min(1180px, calc(100% - 28px)); }
   .header-inner {
@@ -358,7 +346,8 @@ img, video { max-width: 100%; height: auto; }
     padding: .5rem 0;
   }
   .logo { order: 1; margin-right: auto; justify-self: start; }
-  .logo .mark { height: 34px; }
+  .logo .mark { height: 50px; max-width: min(180px, 48vw); }
+  .site-footer .logo .mark { height: 60px; max-width: 210px; }
   .header-tools { order: 2; gap: .45rem; }
   .menu-btn { display: flex; flex-direction: column; justify-content: center; min-width: 44px; min-height: 44px; }
   .header-phone {
@@ -418,6 +407,8 @@ img, video { max-width: 100%; height: auto; }
   .gallery img, .gallery .wide img { height: 220px; }
   .hero p { max-width: none; }
   .header-phone { font-size: .78rem; }
+  .logo .mark { height: 44px; max-width: min(156px, 46vw); }
+  .site-footer .logo .mark { height: 56px; max-width: 200px; }
 }
 
 
